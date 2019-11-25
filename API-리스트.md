@@ -25,12 +25,22 @@ eg)
 
 ### 1. Change Life
 
-Player_life.change(int)
+Life.change(int)
 
 eg)
 `zombie.prototype.onClick = function () {
-    Player_life.change(-5)
+    Life.change(-5)
 }`
 
 => zombie obj를 클릭할 때마다, 플레이어 라이프 5씩 감소
 
+### 2. Change Money
+
+Money.change(int)
+
+eg)
+`zombie.prototype.onClick = function () {
+    Money.change(-5)
+}`
+
+=> Zombie obj를 클릭할 때마다, 플레이어 소지금 5씩 감소
