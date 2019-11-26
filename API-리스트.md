@@ -1,18 +1,18 @@
 
 # API 리스트
 
-## ● Room
+## ● Room & UI
 
 ### 1. Create Room
 
-기존의 방식과 같음
+**기존의 방식과 같음** <br>
+
+eg)
 `_1st_floor_one = game.createRoom("_1st_floor_one", "background.png");`
 
 **추가로, 해당 방의 상단에 라이프와 소지금이 보이길 원한다면, room_list 배열에 방 이름을 추가해줘야 합니다.**
 
-## ● Object
-
-### 1. Create arrow 
+### 2. Create arrow 
 
 `room_name.left_arrow(or right_arrow) = new arrow(room_name, "left_arrow(or right_arrow)", go_to_room);`
 
@@ -21,9 +21,17 @@ eg)
 
 => 1층의 첫번째 방에, 오른쪽 화살표를 만들고, 이것을 클릭하면 1층의 2번째 방으로 이동합니다.
 
-<br>
+### 3. Create Elevator 
+**예시 참조**<br>
 
-### 2. Create empty_box
+eg)
+`_2nd_floor_one.elevator = new obj(_2nd_floor_one, "elevator", "_elevator.png", 100, 1200, 360)`
+
+=> 2층의 첫번째 방에, 엘리베이터로 연결되는 객체 만들기
+
+## ● Object
+
+### 1. Create empty_box
 
 `room_name.name = new empty_box(room_name, "name", width, x_loc, y_loc, show(or go to)_room`
 
