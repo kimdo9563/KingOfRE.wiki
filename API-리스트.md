@@ -14,7 +14,7 @@
 
 ### 1. Create arrow 
 
-`room_name.left_arrow(or right_arrow) = new ClassType(room_name, "left_arrow(or right_arrow)", go_to_room);`
+`room_name.left_arrow(or right_arrow) = new arrow(room_name, "left_arrow(or right_arrow)", go_to_room);`
 
 eg) 
 `_1st_floor_one.right_arrow = new arrow(_1st_floor_one, "right_arrow", _1st_floor_two)`
