@@ -8,39 +8,48 @@
 기존의 방식과 같음
 `_1st_floor_one = game.createRoom("_1st_floor_one", "background.png");`
 
-**추가로, room_list 배열 변수에 방 이름을 추가해줘야 합니다.**
+**추가로, 해당 방의 상단에 라이프와 소지금이 보이길 원한다면, room_list 배열에 방 이름을 추가해줘야 합니다.**
 
 ## ● Object
 
-### 1. Create Object 
+### 1. Create arrow 
 
-`room_name.obj_name = new ClassType(room, name, image, width, x_loc, y_loc);`
+`room_name.left_arrow(or right_arrow) = new ClassType(room_name, "left_arrow(or right_arrow)", go_to_room);`
 
 eg) 
-`_1st_floor_one.zombie = new zombie(_1st_floor_one, "zombie", "zombie.png", 200, 1000, 500);`
+`_1st_floor_one.right_arrow = new arrow(_1st_floor_one, "right_arrow", _1st_floor_two)`
+
+=> 1층의 첫번째 방에, 오른쪽 화살표를 만들고, 이것을 클릭하면 1층의 2번째 방으로 이동합니다.
 
 <br>
+
+### 2. Create empty_box
+
+`room_name.name = new empty_box(room_name, "name", width, x_loc, y_loc, show(or go to)_room`
+
+eg)
+`_elevator_button._2nd_floor = new empty_box(_elevator_button, "_2nd_floor", 60, 700, 500, _2nd_floor_one)`
+
+=> 엘리베이터의 버튼을 예시로, 2층의 버튼을 누르면, 실제로는 UI 위에 빈 박스가 생성되고, 클릭 시 2층으로 이동
 
 ## ● Player (라이프, 소지금 등)
 
 ### 1. Change Life
 
-Life.change(int)
+`Life.change(int)`
 
 eg)
-`zombie.prototype.onClick = function () {
-    Life.change(-5)
-}`
+`_1st_floor_one.zombie = new zombie(_1st_floor_one, "zombie", "zombie.png", 200, 1000, 500);`<br>
+`_1st_floor_one.zombie.onClick = function() { Life.change(-10)}`
 
-=> zombie obj를 클릭할 때마다, 플레이어 라이프 5씩 감소
+=> 1층 첫번째 방에 좀비를 생성한 후, 해당 zombie를 클릭할 때마다, **플레이어 라이프 10씩 감소**
 
 ### 2. Change Money
 
-Money.change(int)
+`Money.change(int)`
 
 eg)
-`zombie.prototype.onClick = function () {
-    Money.change(-5)
-}`
+`_1st_floor_one.zombie = new zombie(_1st_floor_one, "zombie", "zombie.png", 200, 1000, 500);`<br>
+`_1st_floor_one.zombie.onClick = function() { Money.change(-10)}`
 
-=> Zombie obj를 클릭할 때마다, 플레이어 소지금 5씩 감소
+=> 1층 첫번째 방에 좀비를 생성한 후, 해당 zombie를 클릭할 때마다, **플레이어 소지금 10씩 감소**
