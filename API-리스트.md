@@ -31,6 +31,9 @@ eg)
 
 ## ● Object
 
+## **!! 주의 !! <br> new 키워드를 이용해 객체를 할당할 때는, onClick()를 제외한 메소드(lock, hide 등)를 이용할 때는, room.name.obj.lock과 같은 형식으로, 가운데 .obj를 붙여줘야 합니다. <br><br>**
+ 
+
 ### 1. Create empty_box
 
 `room_name.name = new empty_box(room_name, "name", width, x_loc, y_loc, show(or go to)_room`
