@@ -40,6 +40,26 @@ eg)
 
 => 엘리베이터의 버튼을 예시로, 2층의 버튼을 누르면, 실제로는 UI 위에 빈 박스가 생성되고, 클릭 시 2층으로 이동
 
+### 2. Add Quest
+
+    var quest_list = {
+        1: {
+            "name": "quest1",
+            "object": _2nd_floor_one.test_item.obj,
+            "description": "test description",
+            "flag": 0
+        },
+        2: {
+            "name": "quest2",
+            "object" : undefined,
+            "description": "test description",
+            "flag": 0
+        }
+
+**=> 코드 제일 하단에 선언된 quest_list 변수에 JSON 형식으로 퀘스트 내용을 추가하며, 이때 추가된 순서에 따라 퀘스트 순서도 결정
+
+
+
 ## ● Player (라이프, 소지금 등)
 
 ### 1. Change Life
@@ -47,8 +67,9 @@ eg)
 `Life.change(int)`
 
 eg)
-`_1st_floor_one.zombie = new zombie(_1st_floor_one, "zombie", "zombie.png", 200, 1000, 500);`<br>
-`_1st_floor_one.zombie.onClick = function() { Life.change(-10)}`
+
+    _1st_floor_one.zombie = new zombie(_1st_floor_one, "zombie", "zombie.png", 200, 1000, 500);
+    _1st_floor_one.zombie.onClick = function() { Life.change(-10)}
 
 => 1층 첫번째 방에 좀비를 생성한 후, 해당 zombie를 클릭할 때마다, **플레이어 라이프 10씩 감소**
 
@@ -57,7 +78,8 @@ eg)
 `Money.change(int)`
 
 eg)
-`_1st_floor_one.zombie = new zombie(_1st_floor_one, "zombie", "zombie.png", 200, 1000, 500);`<br>
-`_1st_floor_one.zombie.onClick = function() { Money.change(-10)}`
+
+     _1st_floor_one.zombie = new zombie(_1st_floor_one, "zombie", "zombie.png", 200, 1000, 500);
+     _1st_floor_one.zombie.onClick = function() { Money.change(-10)}
 
 => 1층 첫번째 방에 좀비를 생성한 후, 해당 zombie를 클릭할 때마다, **플레이어 소지금 10씩 감소**
