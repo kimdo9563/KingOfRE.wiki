@@ -3,6 +3,9 @@
 
 ## ● Room & UI
 
+## ** 꼭 정해진 위치에 방을 생성해주세요. /* Initialize Room & Value Setting */ 주석 부분 하단 아래에 선언되어야 합니다. **
+
+
 ### 1. Create Room
 
 **기존의 방식과 같음** <br>
