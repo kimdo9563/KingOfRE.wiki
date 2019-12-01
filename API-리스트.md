@@ -17,12 +17,12 @@ eg)
 
 ### 2. Create arrow 
 
-`room_name.left_arrow(or right_arrow) = new arrow(room_name, "left_arrow(or right_arrow)", go_to_room);`
+`room_name.left_arrow(or right_arrow) = new arrow(room_name, "left_arrow(or right_arrow)", go_to_room, width, x_loc, y_loc);`
 
 eg) 
-`_1st_floor_one.right_arrow = new arrow(_1st_floor_one, "right_arrow", _1st_floor_two)`
+`_1st_floor_one.right_arrow = new arrow(_1st_floor_one, "right_arrow", _1st_floor_two, 80, 1000, 200)`
 
-=> 1층의 첫번째 방에, 오른쪽 화살표를 만들고, 이것을 클릭하면 1층의 2번째 방으로 이동합니다.
+=> 1층의 첫번째 방에, 오른쪽 화살표를 만들고, 이것을 클릭하면 1층의 2번째 방으로 이동합니다. (80크기, (x,y) = 1000, 200)
 
 ### 3. Create Elevator 
 **예시 참조**<br>
@@ -75,7 +75,7 @@ eg)
 eg)
 
     _1st_floor_one.zombie = new zombie(_1st_floor_one, "zombie", "zombie.png", 200, 1000, 500);
-    _1st_floor_one.zombie.onClick = function() { Life.change(-10)}
+    _1st_floor_one.zombie.onClick = function() { Player.life_change(-10)}
 
 => 1층 첫번째 방에 좀비를 생성한 후, 해당 zombie를 클릭할 때마다, **플레이어 라이프 10씩 감소**
 
@@ -86,6 +86,6 @@ eg)
 eg)
 
      _1st_floor_one.zombie = new zombie(_1st_floor_one, "zombie", "zombie.png", 200, 1000, 500);
-     _1st_floor_one.zombie.onClick = function() { Money.change(-10)}
+     _1st_floor_one.zombie.onClick = function() { Player.life_change(-10)}
 
 => 1층 첫번째 방에 좀비를 생성한 후, 해당 zombie를 클릭할 때마다, **플레이어 소지금 10씩 감소**
