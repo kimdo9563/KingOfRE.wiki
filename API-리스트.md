@@ -70,7 +70,7 @@ eg)
 
 ### 1. Change Life
 
-`Life.change(int)`
+`Player.life_change(int)`
 
 eg)
 
@@ -81,7 +81,7 @@ eg)
 
 ### 2. Change Money
 
-`Money.change(int)`
+`Player.money_change(int)`
 
 eg)
 
